@@ -42,22 +42,43 @@ const products = [
     },
     {
         id: 3,
-        name: "Proofer",
+        name: "Trolley Rack 32 trays",
         category: "Bakery",
-        price: 9999999999,
-        image: [ "https://i.imgur.com/SpF2rui.png", "https://i.imgur.com/mQbjmg5.png" ], 
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        price: 5000000,
+        image: [ "https://i.imgur.com/epFThzG.png"],
     },
     {
         id: 4,
-        name: "Meja Tray",
+        name: "Proofer 13 Tray",
         category: "Bakery",
-        price: 4000000,
-        image: [ "https://i.imgur.com/gwYXsER.png" , "https://i.imgur.com/cPsEVOh.png" ],
-        description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        price: 5000000,
+        image: [ "https://i.imgur.com/HWr04ki.png" ], 
+        description: "Proofer 13 Tray merupakan mesin untuk proses fermentasi dan pengembangan adonan roti sebelum proses pemanggangan. Dirancang untuk membantu proses proofing dalam kegiatan produksi bakery.",
+        specs: {
+          "Capacity": "13 Trays",
+          "Dimension": "500 × 700 × 1610 mm",
+          "Voltage": "220 V",
+          "Frequency": "50 Hz",
+          "Power": "2.6 kW"
+        }
     },
     {
         id: 5,
+        name: "Proofer 16 Tray",
+        category: "Bakery",
+        price: 6000000,
+        image: [ "https://i.imgur.com/HWr04ki.png" ], 
+        description: "Proofer 16 Tray merupakan mesin untuk proses fermentasi dan pengembangan adonan roti sebelum proses pemanggangan. Cocok untuk kebutuhan produksi bakery dengan kapasitas lebih besar.",
+        specs: {
+          "Capacity": "16 Trays",
+          "Dimension": "500 × 700 × 1880 mm",
+          "Voltage": "220 V",
+          "Frequency": "50 Hz",
+          "Power": "2.6 kW"
+        }
+    },
+    {
+        id: 6,
         name: "Blender",
         category: "Cafe",
         price: 9999999999,
@@ -65,7 +86,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 6,
+        id: 7,
         name: "Meja Bar",
         category: "Cafe",
         price: 9999999999,
@@ -73,7 +94,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 7,
+        id: 8,
         name: "Mesin Es Serut",
         category: "Cafe",
         price: 9999999999,
@@ -81,7 +102,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 8,
+        id: 9,
         name: "Mesin Cup Sealer",
         category: "Cafe",
         price: 9999999999,
@@ -89,7 +110,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 9,
+        id: 10,
         name: "Kitchen Set",
         category: "Hotel",
         price: 9999999999,
@@ -97,7 +118,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 10,
+        id: 11,
         name: "Freezer",
         category: "Hotel",
         price: 9999999999,
@@ -105,7 +126,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 11,
+        id: 12,
         name: "Kulkas",
         category: "Hotel",
         price: 9999999999,
@@ -113,7 +134,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 12,
+        id: 13,
         name: "Tray",
         category: "Aksesoris",
         price: 9999999999,
@@ -121,7 +142,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 13,
+        id: 14,
         name: "Sarung Tangan",
         category: "Aksesoris",
         price: 9999999999,
@@ -129,7 +150,7 @@ const products = [
         description: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     },
     {
-        id: 14,
+        id: 15,
         name: "Rotary Rack Oven",
         category: "Bakery",
         price: 220000000,
@@ -150,6 +171,23 @@ const products = [
         "Daya Listrik": "Hubungi tim FEASBAKE",
         "Konsumsi Gas": "Hubungi tim FEASBAKE",
         "Tipe Lainnya": "FB-12RG (12 Tray), FB-16RG (16 Tray), FB-64RG (64 Tray)"
+        }
+    },
+    {
+        id: 16,
+        name: "Standing Dough Sheeter",
+        category: "Bakery",
+        price: 40000000,
+        image: [ "https://i.imgur.com/GAC5njh.png"],
+        description: "Standing Dough Sheeter merupakan mesin untuk menipiskan dan meratakan adonan secara merata dengan ketebalan yang dapat disesuaikan. Cocok digunakan untuk berbagai kebutuhan produksi bakery dan pastry.",
+        specs: {
+          "Power": "0.55 kW",
+          "Voltage": "220 V",
+          "Conveyor Belt Size": "500 × 2000 mm",
+          "Maximum Rolling Capacity": "6.5 kg",
+          "Folded Size": "880 × 1600 mm",
+          "Expanded Size": "2550 × 1180 mm",
+          "Machine Dimension": "820 × 2550 × 1180 mm"
         }
     },
 ];
