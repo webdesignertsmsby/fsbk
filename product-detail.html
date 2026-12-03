@@ -54,7 +54,7 @@
       aspect-ratio: 1 / 1;
       background-color: white;
       border-radius: 16px;
-      overflow: hidden;
+      oflow: hidden;
       margin-bottom: 0px;
       display: flex;
       align-items: center;
@@ -93,7 +93,7 @@
       cursor: pointer;
       border: 1px solid var(--neutral-200);
       padding: 0px;
-      overflow: hidden;
+      oflow: hidden;
       opacity: 0.6; /* Default inactive opacity */
       transition: all 0.3s ease;
     }
@@ -104,14 +104,14 @@
       box-shadow: 0 0 0 2px var(--brand-100);
     }
 
-    .thumb-item:hover {
+    .thumb-item:ho {
       opacity: 1;
     }
 
     .thumb-img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: co;
     }
 
     /* --- RIGHT COLUMN (CARDS STACK) --- */
@@ -228,7 +228,7 @@
       border-radius: 2px;
     }
     
-    .accordion-icon::before { width: 2px; height: 16px; } /* Garis vertikal */
+    .accordion-icon::before { width: 2px; height: 16px; } /* Garis tikal */
     .accordion-icon::after { width: 16px; height: 2px; } /* Garis horizontal */
 
     /* Animasi + jadi X */
@@ -238,7 +238,7 @@
 
     .accordion-content {
       max-height: 0;
-      overflow: hidden;
+      oflow: hidden;
       transition: max-height 0.4s ease, margin-top 0.4s ease;
       font-size: var(--body-m);
       color: var(--text-secondary);
@@ -262,7 +262,7 @@
       position: relative;
       aspect-ratio: 1 / 1;
       border-radius: 12px;
-      overflow: hidden;
+      oflow: hidden;
       cursor: pointer;
       background-color: var(--neutral-50);
       display: flex;
@@ -278,17 +278,17 @@
       transition: transform 0.3s ease;
     }
 
-    .similar-item:hover .similar-img {
+    .similar-item:ho .similar-img {
       transform: scale(1.05);
     }
 
-    /* White Overlay for Text */
-    .similar-overlay {
+    /* White Olay for Text */
+    .similar-olay {
       position: absolute;
       bottom: 0;
       left: 0;
       width: 100%;
-      /* background-color: rgba(255, 255, 255, 0.9); /* White overlay */
+      /* background-color: rgba(255, 255, 255, 0.9); /* White olay */
       padding: 12px;
       text-align: center;
     }
@@ -299,8 +299,8 @@
       font-weight: 600;
       margin: 0;
       white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      oflow: hidden;
+      text-oflow: ellipsis;
     }
 
     /* RESPONSIVE */
@@ -430,7 +430,7 @@
     </div>
   </nav>
 
-  <div class="mobile-menu-overlay" id="mobileMenu">
+  <div class="mobile-menu-olay" id="mobileMenu">
     <a href="index.html" class="nav-link">BERANDA</a>
     <a href="machine.html" class="nav-link active">MESIN</a>
     <a href="about.html" class="nav-link">TENTANG KAMI</a>
@@ -439,7 +439,7 @@
     <a href="contact.html" class="nav-link">HUBUNGI KAMI</a>
   </div>
 
-  <div class="overlay" id="cartOverlay"></div>
+  <div class="olay" id="cartOlay"></div>
   <aside class="cart-sidebar" id="cartSidebar">
     <div class="cart-header">
         <span class="body-xl" style="font-weight: 700;">Keranjang</span>
@@ -582,7 +582,7 @@
 </footer>
 
 
-  <script src="productData.js?v=3"></script>
+  <script src="productData.js?v=4"></script>
   <script src="cart.js"></script>
   <script>
       // --- 1. LOGIKA NAVBAR SCROLL ---
