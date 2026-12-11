@@ -238,15 +238,15 @@
 
     .accordion-content {
       max-height: 0;
-      oflow: hidden;
+      overflow: hidden;
       transition: max-height 0.4s ease, margin-top 0.4s ease;
       font-size: var(--body-m);
       color: var(--text-secondary);
       line-height: 1.6;
     }
-
+    
     .detail-card.active .accordion-content {
-      max-height: 500px; /* Angka cukup besar untuk menampung konten */
+      max-height: 1500px;
       margin-top: 16px;
     }
 
@@ -259,49 +259,36 @@
     }
 
     .similar-item {
-      position: relative;
-      aspect-ratio: 1 / 1;
-      border-radius: 12px;
-      oflow: hidden;
-      cursor: pointer;
-      background-color: var(--neutral-50);
       display: flex;
-      justify-content: center;
-      align-items: flex-start; 
-      padding-top: 10%;
+      flex-direction: column;
+      gap: 12px;
+      padding: 16px;
+      border-radius: 12px;
+      background-color: var(--neutral-50);
+      border: 1px solid transparent;
+      text-decoration: none;
+      min-width: 0;
+      transition: border-color 0.3s ease;
     }
 
     .similar-img {
-      width: 80%;
-      height: 80%;
+      width: 100%;
+      aspect-ratio: 1 / 1;
       object-fit: contain;
       transition: transform 0.3s ease;
     }
-
-    .similar-item:ho .similar-img {
-      transform: scale(1.05);
-    }
-
-    /* White Olay for Text */
-    .similar-olay {
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      /* background-color: rgba(255, 255, 255, 0.9); /* White olay */
-      padding: 12px;
+    
+    .similar-title {
+      font-size: var(--body-l);
+      font-weight: 700;
+      color: var(--brand-500);
       text-align: center;
     }
 
-    .similar-title {
-      font-size: var(--body-l);
-      color: var(--text-primary);
-      font-weight: 600;
-      margin: 0;
-      white-space: nowrap;
-      oflow: hidden;
-      text-oflow: ellipsis;
-    }
+    .similar-item:hover,
+    .similar-item:focus-visible { border-color: var(--brand-500); }
+    .similar-item:hover .similar-img { transform: scale(1.05); }
+    .similar-item:hover .similar-title { text-decoration: underline; }
 
     /* RESPONSIVE */
     @media (max-width: 1024px) {
@@ -797,16 +784,14 @@
                       .slice(0, 2);
                   
                   similarProducts.forEach(p => {
-                      const simImg = Array.isArray(p.images) ? p.images[0] : (Array.isArray(p.image) ? p.image[0] : p.image);
-                      similarContainer.innerHTML += `
-                          <div class="similar-item" onclick="window.location.href='product-detail.html?id=${p.id}'">
-                              <img src="${simImg}" class="similar-img">
-                              <div class="similar-overlay">
-                                  <span class="similar-name">${p.name}</span>
-                              </div>
-                          </div>
-                      `;
-                  });
+                    const simImg = Array.isArray(p.image) ? p.image[0] : p.image;
+                    similarContainer.innerHTML += `
+                        <a class="similar-item" href="product-detail.html?id=${p.id}">
+                            <img src="${simImg}" alt="" class="similar-img">
+                            <span class="similar-title">${p.name} →</span>
+                        </a>
+                    `;
+                });
               }
   
           } else {
