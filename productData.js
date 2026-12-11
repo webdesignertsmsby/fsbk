@@ -46,6 +46,16 @@ const products = [
         category: "Bakery",
         price: 5000000,
         image: [ "https://i.imgur.com/epFThzG.png"],
+        specs: {
+          "Model": "FB-32RG",
+          "Power Source": "Gas",
+          "Capacity": "32 Trays",
+          "Power": "3 kW",
+          "Voltage": "380 V",
+          "Power Consumption": "7.5 m³/h",
+          "Temperature Range": "20 - 300 °C",
+          "Machine Dimension": "1660 × 2600 × 2420 mm"
+        }
     },
     {
         id: 4,
@@ -226,24 +236,6 @@ const products = [
           "Slice Thickness": "12 mm",
           "Net Weight": "59 kg",
           "Machine Dimension": "650 × 660 × 760 mm"
-        }
-  },
-  {
-        id: 15,
-        name: "32 Trays Gas Rotary Rack Oven",
-        category: "Bakery",
-        price: 40000000, 
-        image: [],
-        description: "32 Trays Gas Rotary Rack Oven merupakan oven rak putar berbahan bakar gas berkapasitas 32 loyang. Cocok digunakan untuk produksi bakery skala besar.",
-        specs: {
-          "Model": "FB-32RG",
-          "Power Source": "Gas",
-          "Capacity": "32 Trays",
-          "Power": "3 kW",
-          "Voltage": "380 V",
-          "Power Consumption": "7.5 m³/h",
-          "Temperature Range": "20 - 300 °C",
-          "Machine Dimension": "1660 × 2600 × 2420 mm"
         }
   },
 ];
